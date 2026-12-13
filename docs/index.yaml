@@ -2,8 +2,18 @@ apiVersion: v1
 entries:
   terraform-controller:
   - apiVersion: v1
+    appVersion: 0.9.2
+    created: "2026-12-13T13:35:45.04496956Z"
+    description: A Kubernetes Terraform controller
+    digest: 73812224981524d3ec5b5f98e79edf6b470ac6582a5ba3d43bdde3a92311613f
+    home: https://github.com/oam-dev/terraform-controller
+    name: terraform-controller
+    urls:
+    - https://kubevela.github.io/charts/terraform-controller-0.9.2.tgz
+    version: 0.9.2
+  - apiVersion: v1
     appVersion: 0.9.1
-    created: "2026-12-12T11:04:46.780982653Z"
+    created: "2026-12-13T13:35:45.044313526Z"
     description: A Kubernetes Terraform controller
     digest: 3e3aa8eb885fb07c2eaab9d2148dca3a43e715e36a9c706da9735ff4768d94f1
     home: https://github.com/oam-dev/terraform-controller
@@ -13,7 +23,7 @@ entries:
     version: 0.9.1
   - apiVersion: v1
     appVersion: 0.9.0
-    created: "2026-12-12T11:04:46.780741124Z"
+    created: "2026-12-13T13:35:45.043646016Z"
     description: A Kubernetes Terraform controller
     digest: 32afea7a36ac92e92d29c4d8e009ffcce5d973ef94c0ed11bb6c3c64a709e5e9
     home: https://github.com/oam-dev/terraform-controller
@@ -23,7 +33,7 @@ entries:
     version: 0.9.0
   - apiVersion: v1
     appVersion: 0.9.0-alpha.1
-    created: "2026-12-12T11:04:46.780482649Z"
+    created: "2026-12-13T13:35:45.042982325Z"
     description: A Kubernetes Terraform controller
     digest: 3341a2e2852edc102e438cc59e7fe504ee35a33a6ab186ab41047dc6ca78f6ff
     home: https://github.com/oam-dev/terraform-controller
@@ -33,7 +43,7 @@ entries:
     version: 0.9.0-alpha.1
   - apiVersion: v1
     appVersion: 0.8.2
-    created: "2026-12-12T11:04:46.78028801Z"
+    created: "2026-12-13T13:35:45.042375046Z"
     description: A Kubernetes Terraform controller
     digest: 9adff88dd6425f553107c260d7b808cd6b406594dd00dc6ec7ad92c1882a4b0c
     home: https://github.com/oam-dev/terraform-controller
@@ -43,7 +53,7 @@ entries:
     version: 0.8.2
   - apiVersion: v1
     appVersion: 0.8.1
-    created: "2026-12-12T11:04:46.780094993Z"
+    created: "2026-12-13T13:35:45.04167993Z"
     description: A Kubernetes Terraform controller
     digest: 95538c5d5de692416abd442986d0197b513ffdcecfc82fcfbbb1f0ed9ce559d0
     home: https://github.com/oam-dev/terraform-controller
@@ -53,7 +63,7 @@ entries:
     version: 0.8.1
   - apiVersion: v1
     appVersion: 0.8.0
-    created: "2026-12-12T11:04:46.779883949Z"
+    created: "2026-12-13T13:35:45.041064141Z"
     description: A Kubernetes Terraform controller
     digest: 0e80f73bf0154a81cf8ed6dce16267dccc2f74cbb556e38bce633d0f4e44e9a0
     home: https://github.com/oam-dev/terraform-controller
@@ -63,7 +73,7 @@ entries:
     version: 0.8.0
   - apiVersion: v1
     appVersion: 0.7.12
-    created: "2026-12-12T11:04:46.779649159Z"
+    created: "2026-12-13T13:35:45.040405382Z"
     description: A Kubernetes Terraform controller
     digest: 2ce693df5a1ff359b7f4637f60c92be6ff351c64ccd48f1aeca8d14881a8b7d1
     home: https://github.com/oam-dev/terraform-controller
@@ -73,7 +83,7 @@ entries:
     version: 0.7.12
   - apiVersion: v1
     appVersion: 0.7.11
-    created: "2026-12-12T11:04:46.779391045Z"
+    created: "2026-12-13T13:35:45.03954142Z"
     description: A Kubernetes Terraform controller
     digest: 240ccee0eef72775f831b42266c8407341825a133e725dac68a3d2b0142f6170
     home: https://github.com/oam-dev/terraform-controller
@@ -83,7 +93,7 @@ entries:
     version: 0.7.11
   - apiVersion: v1
     appVersion: 0.3.3
-    created: "2026-12-12T11:04:46.779050993Z"
+    created: "2026-12-13T13:35:45.038652774Z"
     description: A Kubernetes Terraform controller
     digest: 68939d08ec99b4d8e2c58ad321b23ee41ce3f1e4bf5c0bc8bcfb10eb7f345a6c
     home: https://github.com/oam-dev/terraform-controller
@@ -94,7 +104,7 @@ entries:
   vector-controller:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-12T11:04:46.781287297Z"
+    created: "2026-12-13T13:35:45.045778043Z"
     description: A Helm chart for Kubernetes
     digest: 0a376ed603fc6cf6758705ab190ad6dc16a55b7feee18736ef7a5500d6ea0141
     name: vector-controller
@@ -105,7 +115,7 @@ entries:
   vela-core:
   - apiVersion: v2
     appVersion: 1.12.0-alpha.4
-    created: "2026-12-12T11:04:46.859290596Z"
+    created: "2026-12-13T13:35:45.190456256Z"
     description: A Helm chart for KubeVela core
     digest: be1b25548afee67d5fda03b720249e463e7d0c3aec16464d1bd7e5fc493cea55
     home: https://kubevela.io
@@ -117,7 +127,7 @@ entries:
     version: 1.12.0-alpha.4
   - apiVersion: v2
     appVersion: 1.12.0-alpha.3
-    created: "2026-12-12T11:04:46.854856018Z"
+    created: "2026-12-13T13:35:45.182840232Z"
     description: A Helm chart for KubeVela core
     digest: 6174a40e21846b55f46412695c062e687f642c2829399cdfc2c8014e420fa446
     home: https://kubevela.io
@@ -129,7 +139,7 @@ entries:
     version: 1.12.0-alpha.3
   - apiVersion: v2
     appVersion: 1.12.0-alpha.2
-    created: "2026-12-12T11:04:46.850651869Z"
+    created: "2026-12-13T13:35:45.176430538Z"
     description: A Helm chart for KubeVela core
     digest: c9d41381400f7ac290e6743585821a4a7e1fea91d6b4a7a165d12d77b7925b9f
     home: https://kubevela.io
@@ -141,7 +151,7 @@ entries:
     version: 1.12.0-alpha.2
   - apiVersion: v2
     appVersion: 1.12.0-alpha.1
-    created: "2026-12-12T11:04:46.846925655Z"
+    created: "2026-12-13T13:35:45.168710462Z"
     description: A Helm chart for KubeVela core
     digest: 8fb34bd0dad2dd7b59785b2e90fbbe1b3e5d47b287c69dbffe6c2f4059d7e5bf
     home: https://kubevela.io
@@ -153,7 +163,7 @@ entries:
     version: 1.12.0-alpha.1
   - apiVersion: v2
     appVersion: 1.11.2
-    created: "2026-12-12T11:04:46.842956083Z"
+    created: "2026-12-13T13:35:45.161958377Z"
     description: A Helm chart for KubeVela core
     digest: 8ffe4b32bde78a934201b1f49fbeaad422b10f426dc131fab272424207c1b962
     home: https://kubevela.io
@@ -165,7 +175,7 @@ entries:
     version: 1.11.2
   - apiVersion: v2
     appVersion: 1.11.1
-    created: "2026-12-12T11:04:46.840015968Z"
+    created: "2026-12-13T13:35:45.156815127Z"
     description: A Helm chart for KubeVela core
     digest: e86ae7ecf9c2519e9b5cd4b270244c81aa60bbfd2347457ebd37923818e44c32
     home: https://kubevela.io
@@ -177,7 +187,7 @@ entries:
     version: 1.11.1
   - apiVersion: v2
     appVersion: 1.11.0
-    created: "2026-12-12T11:04:46.83626917Z"
+    created: "2026-12-13T13:35:45.151011772Z"
     description: A Helm chart for KubeVela core
     digest: d8b9360afc0eaf7700bf15caa9b6be7cf21db3367852650eb17e916f36f59258
     home: https://kubevela.io
@@ -189,7 +199,7 @@ entries:
     version: 1.11.0
   - apiVersion: v2
     appVersion: 1.11.0-alpha.6
-    created: "2026-12-12T11:04:46.833677254Z"
+    created: "2026-12-13T13:35:45.146477946Z"
     description: A Helm chart for KubeVela core
     digest: 3169058cd7a2399cd25996fcb8c6f764d21038ad8635bb7855788eb43b99df07
     home: https://kubevela.io
@@ -201,7 +211,7 @@ entries:
     version: 1.11.0-alpha.6
   - apiVersion: v2
     appVersion: 1.11.0-alpha.5
-    created: "2026-12-12T11:04:46.830523832Z"
+    created: "2026-12-13T13:35:45.141028561Z"
     description: A Helm chart for KubeVela core
     digest: 80de001a7c1dea12e498bcd97ddc0a3e748c0db8834c48f6d0d28bbe06f59232
     home: https://kubevela.io
@@ -213,7 +223,7 @@ entries:
     version: 1.11.0-alpha.5
   - apiVersion: v2
     appVersion: 1.11.0-alpha.4
-    created: "2026-12-12T11:04:46.827899167Z"
+    created: "2026-12-13T13:35:45.136477894Z"
     description: A Helm chart for KubeVela core
     digest: 742aa847a03bf55837a7a75d1c90abb21892c5265afd1a71bff8f3fc80df52e1
     home: https://kubevela.io
@@ -225,7 +235,7 @@ entries:
     version: 1.11.0-alpha.4
   - apiVersion: v2
     appVersion: 1.11.0-alpha.3
-    created: "2026-12-12T11:04:46.824038923Z"
+    created: "2026-12-13T13:35:45.129295494Z"
     description: A Helm chart for KubeVela core
     digest: 85c8f4043f57cefa8f51b685429dedfc31968478b8d824a2549c25ef3fa47e82
     home: https://kubevela.io
@@ -237,7 +247,7 @@ entries:
     version: 1.11.0-alpha.3
   - apiVersion: v2
     appVersion: 1.11.0-alpha.2
-    created: "2026-12-12T11:04:46.820434781Z"
+    created: "2026-12-13T13:35:45.122484789Z"
     description: A Helm chart for KubeVela core
     digest: 5d12813ed6f876a46d11c4d9257afd4bd7f0b761b078201bfb3459963e928a9f
     home: https://kubevela.io
@@ -249,7 +259,7 @@ entries:
     version: 1.11.0-alpha.2
   - apiVersion: v2
     appVersion: 1.11.0-alpha.1
-    created: "2026-12-12T11:04:46.816840093Z"
+    created: "2026-12-13T13:35:45.118290145Z"
     description: A Helm chart for KubeVela core
     digest: f8409b72cae256a98dfdfd1397a07f6fd1f9d3e2664abd5808ea6f5097e30db9
     home: https://kubevela.io
@@ -261,7 +271,7 @@ entries:
     version: 1.11.0-alpha.1
   - apiVersion: v2
     appVersion: 1.10.10
-    created: "2026-12-12T11:04:46.793118212Z"
+    created: "2026-12-13T13:35:45.067061302Z"
     description: A Helm chart for KubeVela core
     digest: 1c6858147f1659fc136ac8d09f0eea6a0d3c51f407f5003349bfe3441d887a33
     home: https://kubevela.io
@@ -273,7 +283,7 @@ entries:
     version: 1.10.10
   - apiVersion: v2
     appVersion: 1.10.9
-    created: "2026-12-12T11:04:46.813983997Z"
+    created: "2026-12-13T13:35:45.112859237Z"
     description: A Helm chart for KubeVela core
     digest: 7dc02851f0844719afc947f0ed12dc2859eca92e0cea199be2329e570e4beef7
     home: https://kubevela.io
@@ -285,7 +295,7 @@ entries:
     version: 1.10.9
   - apiVersion: v2
     appVersion: 1.10.8
-    created: "2026-12-12T11:04:46.811717575Z"
+    created: "2026-12-13T13:35:45.108679295Z"
     description: A Helm chart for KubeVela core
     digest: cd904a9f976984e48f89210e2e257f961b1a88ab095462f861844f56a34ea7ac
     home: https://kubevela.io
@@ -297,7 +307,7 @@ entries:
     version: 1.10.8
   - apiVersion: v2
     appVersion: 1.10.7
-    created: "2026-12-12T11:04:46.808808417Z"
+    created: "2026-12-13T13:35:45.102644046Z"
     description: A Helm chart for KubeVela core
     digest: f45d2234e3e7a43dc128eb61b85a6964e874d3286faaf2b61ab8cdc378677e9a
     home: https://kubevela.io
@@ -309,7 +319,7 @@ entries:
     version: 1.10.7
   - apiVersion: v2
     appVersion: 1.10.6
-    created: "2026-12-12T11:04:46.806028938Z"
+    created: "2026-12-13T13:35:45.096504176Z"
     description: A Helm chart for KubeVela core
     digest: 42d8464a1f5102bf1ed35f2d93bc78fdf173a74398110b4973d10cbe989800a5
     home: https://kubevela.io
@@ -321,7 +331,7 @@ entries:
     version: 1.10.6
   - apiVersion: v2
     appVersion: 1.10.5
-    created: "2026-12-12T11:04:46.803697349Z"
+    created: "2026-12-13T13:35:45.090241483Z"
     description: A Helm chart for KubeVela core
     digest: 58b031f24c81c33f90f1520aea1d87a0f4257a5f9495cf22691316495b635566
     home: https://kubevela.io
@@ -333,7 +343,7 @@ entries:
     version: 1.10.5
   - apiVersion: v2
     appVersion: 1.10.4
-    created: "2026-12-12T11:04:46.80076112Z"
+    created: "2026-12-13T13:35:45.086097794Z"
     description: A Helm chart for KubeVela core
     digest: 0f57a9ba0b9ad2febb918c6e770f86ee702f0b30bc1e2443d6af0f20f2ead4fc
     home: https://kubevela.io
@@ -345,7 +355,7 @@ entries:
     version: 1.10.4
   - apiVersion: v2
     appVersion: 1.10.3
-    created: "2026-12-12T11:04:46.798425255Z"
+    created: "2026-12-13T13:35:45.079960014Z"
     description: A Helm chart for KubeVela core
     digest: bcc55f1d6793b8bf1e848157018a8c118c0da92874de0ebe6a88d22686ad7ec9
     home: https://kubevela.io
@@ -357,7 +367,7 @@ entries:
     version: 1.10.3
   - apiVersion: v2
     appVersion: 1.10.2
-    created: "2026-12-12T11:04:46.795461268Z"
+    created: "2026-12-13T13:35:45.073584697Z"
     description: A Helm chart for KubeVela core
     digest: 064f9c150cc2f3d11d2685fb3b9c256fa8d8981bbb616abf25e2af48110fc0e8
     home: https://kubevela.io
@@ -369,7 +379,7 @@ entries:
     version: 1.10.2
   - apiVersion: v2
     appVersion: 1.10.1
-    created: "2026-12-12T11:04:46.790119257Z"
+    created: "2026-12-13T13:35:45.062477441Z"
     description: A Helm chart for KubeVela core
     digest: 21c15f708768cb2bab066dc9d7d5cecbbc141ea988d07e629afebbc1ac8edba7
     home: https://kubevela.io
@@ -381,7 +391,7 @@ entries:
     version: 1.10.1
   - apiVersion: v2
     appVersion: 1.10.0
-    created: "2026-12-12T11:04:46.787087269Z"
+    created: "2026-12-13T13:35:45.057120473Z"
     description: A Helm chart for KubeVela core
     digest: 28f9abd88e20f00996bb9a4ad9216c85e6d4feb009b37366b14f25ea682e185a
     home: https://kubevela.io
@@ -393,7 +403,7 @@ entries:
     version: 1.10.0
   - apiVersion: v2
     appVersion: 1.10.0-alpha.1
-    created: "2026-12-12T11:04:46.784650694Z"
+    created: "2026-12-13T13:35:45.052855786Z"
     description: A Helm chart for KubeVela core
     digest: d5df876613d5e4c1dc56dc814b94b231e1eec68cc8b681e221056602aeb474a8
     home: https://kubevela.io
@@ -405,7 +415,7 @@ entries:
     version: 1.10.0-alpha.1
   - apiVersion: v2
     appVersion: 1.9.15
-    created: "2026-12-12T11:04:46.909199398Z"
+    created: "2026-12-13T13:35:45.263174285Z"
     description: A Helm chart for KubeVela core
     digest: c2cd464ea51d70d6f39dd7eb50618e65615530c995a63a54279d3cfe00a8e9d2
     home: https://kubevela.io
@@ -417,7 +427,7 @@ entries:
     version: 1.9.15
   - apiVersion: v2
     appVersion: 1.9.14
-    created: "2026-12-12T11:04:46.905715715Z"
+    created: "2026-12-13T13:35:45.258944172Z"
     description: A Helm chart for KubeVela core
     digest: f5ae5a8a4ffbf49ce36e80e31c07f4d68a152082f3977a193259035634e90e82
     home: https://kubevela.io
@@ -429,7 +439,7 @@ entries:
     version: 1.9.14
   - apiVersion: v2
     appVersion: 1.9.13
-    created: "2026-12-12T11:04:46.902629987Z"
+    created: "2026-12-13T13:35:45.254077521Z"
     description: A Helm chart for KubeVela core
     digest: 6d72c571ebd6372c7bd200bb6a2be59a0d279dca9ee089f543d2c9cc1a9270f1
     home: https://kubevela.io
@@ -441,7 +451,7 @@ entries:
     version: 1.9.13
   - apiVersion: v2
     appVersion: 1.9.12
-    created: "2026-12-12T11:04:46.900296746Z"
+    created: "2026-12-13T13:35:45.250193117Z"
     description: A Helm chart for KubeVela core
     digest: 844a9ff816163342ed2dc97fbc46d92b18669027593b7b319957c66f66c4e926
     home: https://kubevela.io
@@ -453,7 +463,7 @@ entries:
     version: 1.9.12
   - apiVersion: v2
     appVersion: 1.9.11
-    created: "2026-12-12T11:04:46.896815102Z"
+    created: "2026-12-13T13:35:45.245403227Z"
     description: A Helm chart for KubeVela core
     digest: 1812db271da4787fe539bbfe1a892026f4b0ffff29b0b8851123735e8249a4bc
     home: https://kubevela.io
@@ -465,7 +475,7 @@ entries:
     version: 1.9.11
   - apiVersion: v2
     appVersion: 1.9.10
-    created: "2026-12-12T11:04:46.893374072Z"
+    created: "2026-12-13T13:35:45.241514886Z"
     description: A Helm chart for KubeVela core
     digest: e38ffafdb1e273f3a46629020956e9bf4b7c26c14a29aa817c2447150b098ff5
     home: https://kubevela.io
@@ -477,7 +487,7 @@ entries:
     version: 1.9.10
   - apiVersion: v2
     appVersion: 1.9.9
-    created: "2026-12-12T11:04:46.934138787Z"
+    created: "2026-12-13T13:35:45.298390871Z"
     description: A Helm chart for KubeVela core
     digest: 51442918b3a1f0c6fcf637014ce00877254c2963611533d6c668a643133b7a6f
     home: https://kubevela.io
@@ -489,7 +499,7 @@ entries:
     version: 1.9.9
   - apiVersion: v2
     appVersion: 1.9.8
-    created: "2026-12-12T11:04:46.93166068Z"
+    created: "2026-12-13T13:35:45.2944556Z"
     description: A Helm chart for KubeVela core
     digest: 58e8716e7eda6d8d73e256ff2097223ab181f6ba8ca45550574f2463c1f4a8b2
     home: https://kubevela.io
@@ -501,7 +511,7 @@ entries:
     version: 1.9.8
   - apiVersion: v2
     appVersion: 1.9.7
-    created: "2026-12-12T11:04:46.927950506Z"
+    created: "2026-12-13T13:35:45.289528185Z"
     description: A Helm chart for KubeVela core
     digest: 0fd6864cd102aa59083fd3220229800a14d2a12a5886af7d1bf2629e9613608a
     home: https://kubevela.io
@@ -513,7 +523,7 @@ entries:
     version: 1.9.7
   - apiVersion: v2
     appVersion: 1.9.6
-    created: "2026-12-12T11:04:46.924479151Z"
+    created: "2026-12-13T13:35:45.285567112Z"
     description: A Helm chart for KubeVela core
     digest: da3481acb3514b4dc00d64ef4841a753f1cda769799f77c8e8d6ba7a057434ac
     home: https://kubevela.io
@@ -525,7 +535,7 @@ entries:
     version: 1.9.6
   - apiVersion: v2
     appVersion: 1.9.5
-    created: "2026-12-12T11:04:46.92121129Z"
+    created: "2026-12-13T13:35:45.280718807Z"
     description: A Helm chart for KubeVela core
     digest: d864a068d409838a031b4161be323978f7b2023ece5f52a3ca81ea964fd2b48b
     home: https://kubevela.io
@@ -537,7 +547,7 @@ entries:
     version: 1.9.5
   - apiVersion: v2
     appVersion: 1.9.4
-    created: "2026-12-12T11:04:46.918888614Z"
+    created: "2026-12-13T13:35:45.27681702Z"
     description: A Helm chart for KubeVela core
     digest: e9acb64a4b837ac73c618ae5eb2f3f51c5fd6e1d5ca23c79479141ded1cf5b97
     home: https://kubevela.io
@@ -549,7 +559,7 @@ entries:
     version: 1.9.4
   - apiVersion: v2
     appVersion: 1.9.3
-    created: "2026-12-12T11:04:46.915681672Z"
+    created: "2026-12-13T13:35:45.271985464Z"
     description: A Helm chart for KubeVela core
     digest: 59d484a0f36d0d8488d6f1d539f844798a83eee9177bf39cd6d348f8c44b8061
     home: https://kubevela.io
@@ -561,7 +571,7 @@ entries:
     version: 1.9.3
   - apiVersion: v2
     appVersion: 1.9.2
-    created: "2026-12-12T11:04:46.913086361Z"
+    created: "2026-12-13T13:35:45.26807687Z"
     description: A Helm chart for KubeVela core
     digest: a2ed905486c19a178250440c977cc3ecd54f03cac99d84466d94d2f16bb6838f
     home: https://kubevela.io
@@ -573,7 +583,7 @@ entries:
     version: 1.9.2
   - apiVersion: v2
     appVersion: 1.9.1
-    created: "2026-12-12T11:04:46.889772333Z"
+    created: "2026-12-13T13:35:45.236632328Z"
     description: A Helm chart for KubeVela core
     digest: e6e0d6251fbc2f9379e0673e6c4bca8e116fe3030dc1ae036672096fbce39996
     home: https://kubevela.io
@@ -585,7 +595,7 @@ entries:
     version: 1.9.1
   - apiVersion: v2
     appVersion: 1.9.0
-    created: "2026-12-12T11:04:46.886336031Z"
+    created: "2026-12-13T13:35:45.232755304Z"
     description: A Helm chart for KubeVela core
     digest: e410b55b71df3b385940b125029614ea86af6f0e4730b65d04a5522f7e7334e6
     home: https://kubevela.io
@@ -597,7 +607,7 @@ entries:
     version: 1.9.0
   - apiVersion: v2
     appVersion: 1.9.0-beta.3
-    created: "2026-12-12T11:04:46.884095247Z"
+    created: "2026-12-13T13:35:45.228116682Z"
     description: A Helm chart for KubeVela core
     digest: df4c8f181e718e0f54f1da410a0f749a137886aab3a4c4bdd030cd081ba7b1db
     home: https://kubevela.io
@@ -609,7 +619,7 @@ entries:
     version: 1.9.0-beta.3
   - apiVersion: v2
     appVersion: 1.9.0-beta.2
-    created: "2026-12-12T11:04:46.881094386Z"
+    created: "2026-12-13T13:35:45.224199937Z"
     description: A Helm chart for KubeVela core
     digest: 4e98c648b96fca437d379c3f6391024d540a362fc7b26d9ccdf3e75332e40684
     home: https://kubevela.io
@@ -621,7 +631,7 @@ entries:
     version: 1.9.0-beta.2
   - apiVersion: v2
     appVersion: 1.9.0-beta.1.post1
-    created: "2026-12-12T11:04:46.878716388Z"
+    created: "2026-12-13T13:35:45.219276331Z"
     description: A Helm chart for KubeVela core
     digest: 23c18a88512ef3188de5fe8a50dba21c140d73a27cfb57028f4423844d9cf779
     home: https://kubevela.io
@@ -633,7 +643,7 @@ entries:
     version: 1.9.0-beta.1.post1
   - apiVersion: v2
     appVersion: 1.8.2
-    created: "2026-12-12T11:04:46.874324109Z"
+    created: "2026-12-13T13:35:45.213493254Z"
     description: A Helm chart for KubeVela core
     digest: 100d9990db673b24bb66b42113ff162eb5a95be2c7ebaa53f72c723846bc955a
     home: https://kubevela.io
@@ -645,7 +655,7 @@ entries:
     version: 1.8.2
   - apiVersion: v2
     appVersion: 1.7.7
-    created: "2026-12-12T11:04:46.870077451Z"
+    created: "2026-12-13T13:35:45.208696597Z"
     description: A Helm chart for KubeVela core
     digest: af72f55522687ff18e279af7ac226e80d2a1b790e95f06942fcfda54aab54b4c
     home: https://kubevela.io
@@ -657,7 +667,7 @@ entries:
     version: 1.7.7
   - apiVersion: v2
     appVersion: 1.6.8
-    created: "2026-12-12T11:04:46.866434985Z"
+    created: "2026-12-13T13:35:45.203184478Z"
     description: A Helm chart for KubeVela core
     digest: 1293dbdb39452e638d2b1fbbce3d9ed9ed2fece6822438eea4436e89b7f1cc59
     home: https://kubevela.io
@@ -669,7 +679,7 @@ entries:
     version: 1.6.8
   - apiVersion: v2
     appVersion: 1.5.11
-    created: "2026-12-12T11:04:46.862818441Z"
+    created: "2026-12-13T13:35:45.196878937Z"
     description: A Helm chart for KubeVela core
     digest: a74f4af89819741a3fcb770c5f02a564a10a4b6eae6d6216f927891ecb143e78
     home: https://kubevela.io
@@ -682,7 +692,7 @@ entries:
   vela-prism:
   - apiVersion: v1
     appVersion: 1.6.0
-    created: "2026-12-12T11:04:46.934583258Z"
+    created: "2026-12-13T13:35:45.299128081Z"
     description: A Helm chart for KubeVela API Extensions
     digest: 9636fdd0657d29b7b04d3bd6b80c4b93c03a3a9c4ee5de07b6bda3cab0984d17
     home: https://github.com/kubevela/vela-prism
@@ -694,7 +704,7 @@ entries:
     version: 1.6.0
   - apiVersion: v1
     appVersion: 0.6.0
-    created: "2026-12-12T11:04:46.934372445Z"
+    created: "2026-12-13T13:35:45.298769543Z"
     description: A Helm chart for KubeVela API Extensions
     digest: eb4016038f90834a43f0b15739298e75d3a850c069a723fdc497b8effe59acf0
     home: https://github.com/kubevela/vela-prism
@@ -707,7 +717,7 @@ entries:
   vela-workflow:
   - apiVersion: v2
     appVersion: 0.8.0
-    created: "2026-12-12T11:04:46.946447817Z"
+    created: "2026-12-13T13:35:45.319044829Z"
     description: A Helm chart for KubeVela Workflow
     digest: ffa10c4caf1a9528bfa330837551a3313bd29e48b362459936acd2f6e9739c61
     home: https://kubevela.io
@@ -719,7 +729,7 @@ entries:
     version: 0.8.0
   - apiVersion: v2
     appVersion: 0.8.0-alpha.3
-    created: "2026-12-12T11:04:46.945380168Z"
+    created: "2026-12-13T13:35:45.317282311Z"
     description: A Helm chart for KubeVela Workflow
     digest: 793bdd0308a3431317d5300e4ccec3feb6ba64535d121e4dbcb66a8c68abfaa5
     home: https://kubevela.io
@@ -731,7 +741,7 @@ entries:
     version: 0.8.0-alpha.3
   - apiVersion: v2
     appVersion: 0.8.0-alpha.2
-    created: "2026-12-12T11:04:46.944281243Z"
+    created: "2026-12-13T13:35:45.315565979Z"
     description: A Helm chart for KubeVela Workflow
     digest: 5baf7945c9fda22290decf435c9c99141b583cd3d36d7b114c37a805b1409d0b
     home: https://kubevela.io
@@ -743,7 +753,7 @@ entries:
     version: 0.8.0-alpha.2
   - apiVersion: v2
     appVersion: 0.8.0-alpha.1
-    created: "2026-12-12T11:04:46.942694386Z"
+    created: "2026-12-13T13:35:45.313805718Z"
     description: A Helm chart for KubeVela Workflow
     digest: e4b11cebbef155fd46f38cdeca600f8cae080c6599d40557415567ae00e6d5e8
     home: https://kubevela.io
@@ -755,7 +765,7 @@ entries:
     version: 0.8.0-alpha.1
   - apiVersion: v2
     appVersion: 0.7.3
-    created: "2026-12-12T11:04:46.941737853Z"
+    created: "2026-12-13T13:35:45.310931263Z"
     description: A Helm chart for KubeVela Workflow
     digest: b869a2814ef6e1fc88ebabf7b97873276a279ae9369c8fbe23a404dec4c63143
     home: https://kubevela.io
@@ -767,7 +777,7 @@ entries:
     version: 0.7.3
   - apiVersion: v2
     appVersion: 0.7.2
-    created: "2026-12-12T11:04:46.940810053Z"
+    created: "2026-12-13T13:35:45.309391446Z"
     description: A Helm chart for KubeVela Workflow
     digest: 64f60dd99f8a4cf3e22121a735aaf8ea26776123edc2993cf38de64872075a57
     home: https://kubevela.io
@@ -779,7 +789,7 @@ entries:
     version: 0.7.2
   - apiVersion: v2
     appVersion: 0.7.1
-    created: "2026-12-12T11:04:46.939965126Z"
+    created: "2026-12-13T13:35:45.308055128Z"
     description: A Helm chart for KubeVela Workflow
     digest: 785bf548d090077e0352944c5b78111683f752b7a5d5e8f40a2754c10db789d7
     home: https://kubevela.io
@@ -791,7 +801,7 @@ entries:
     version: 0.7.1
   - apiVersion: v2
     appVersion: 0.7.0
-    created: "2026-12-12T11:04:46.939152657Z"
+    created: "2026-12-13T13:35:45.306676039Z"
     description: A Helm chart for KubeVela Workflow
     digest: 953f368d03d6d25db0b58515d09b9833085ebd182e1894941349fe10d78a9959
     home: https://kubevela.io
@@ -803,7 +813,7 @@ entries:
     version: 0.7.0
   - apiVersion: v2
     appVersion: 0.6.5
-    created: "2026-12-12T11:04:46.937601228Z"
+    created: "2026-12-13T13:35:45.305338841Z"
     description: A Helm chart for KubeVela Workflow
     digest: 4a89fca24fdf9d281db63523650fd389e25b9e9cf1027e0a080786503a713ceb
     home: https://kubevela.io
@@ -815,7 +825,7 @@ entries:
     version: 0.6.5
   - apiVersion: v2
     appVersion: 0.6.3
-    created: "2026-12-12T11:04:46.936771344Z"
+    created: "2026-12-13T13:35:45.303791361Z"
     description: A Helm chart for KubeVela Workflow
     digest: a88170457f62a08403d678d1ffc647d8651488555039f8c9a16a41d18ff0eeae
     home: https://kubevela.io
@@ -827,7 +837,7 @@ entries:
     version: 0.6.3
   - apiVersion: v2
     appVersion: 0.6.0
-    created: "2026-12-12T11:04:46.936013556Z"
+    created: "2026-12-13T13:35:45.301614221Z"
     description: A Helm chart for KubeVela Workflow
     digest: b878779139d730f2794b4929186c6d3286c4bd4b6a18a96f6e2a99030d3826f6
     home: https://kubevela.io
@@ -839,7 +849,7 @@ entries:
     version: 0.6.0
   - apiVersion: v2
     appVersion: 0.4.3
-    created: "2026-12-12T11:04:46.935277341Z"
+    created: "2026-12-13T13:35:45.300358793Z"
     description: A Helm chart for KubeVela Workflow
     digest: 718f97245954b6e77b2d023c53686315760329001436e50e23b4c8ec55c81f55
     home: https://kubevela.io
@@ -849,4 +859,4 @@ entries:
     urls:
     - https://kubevela.github.io/charts/vela-workflow-0.4.3.tgz
     version: 0.4.3
-generated: "2026-12-12T11:04:46.778326415Z"
+generated: "2026-12-13T13:35:45.037300417Z"
